@@ -1,0 +1,5 @@
+# BeejPaani
+
+Seed + water advisory tool for farmers (variety selection + irrigation planning).
+
+Built for the 1-Month Build Challenge.
